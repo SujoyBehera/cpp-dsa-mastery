@@ -15,7 +15,7 @@ Every solution in this repository follows:
 
 | Phase | Topic | Status | Exam Score |
 | :--- | :--- | :--- | :--- |
-| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | In Progress (Session 1/10) | — |
+| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | In Progress (Session 1/10 Done — Next: Session 2) | — |
 | **Phase 1** | Linear Patterns & Binary Search | Locked | — |
 | **Phase 2** | Recursion, Backtracking & Bit Manipulation | Locked | — |
 | **Phase 3** | Linked Lists, Stacks, Queues, Heaps & Greedy | Locked | — |

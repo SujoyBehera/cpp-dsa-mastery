@@ -5,4 +5,4 @@
 
 | Date Added | Problem | Phase / Pattern | Why Tagged | +3d Cold | +10d Cold | +30d Cold |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| — | *(Empty — ready for Phase 0)* | — | — | [ ] | [ ] | [ ] |
+| 2026-12-17 | LeetCode #121 — Best Time to Buy and Sell Stock | Phase 0 / Running Min Invariant (`O(N)`) | Used Tier-2/3 hints on left-to-right `minprice` state | [ ] (Due Dec 20) | [ ] (Due Dec 27) | [ ] (Due Jan 16) |
