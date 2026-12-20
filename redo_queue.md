@@ -6,3 +6,4 @@
 | Date Added | Problem | Phase / Pattern | Why Tagged | +3d Cold | +10d Cold | +30d Cold |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
 | 2026-12-17 | LeetCode #121 — Best Time to Buy and Sell Stock | Phase 0 / Running Min Invariant (`O(N)`) | Used Tier-2/3 hints on left-to-right `minprice` state | [ ] (Due Dec 20) | [ ] (Due Dec 27) | [ ] (Due Jan 16) |
+| 2026-12-20 | LeetCode #283 — Move Zeroes | Phase 0 / In-Place `pos` Write-Pointer (`O(N)` Time, `O(1)` Space) | Used visual trace hint on `swap(nums[pos], nums[i])` vs copy | [ ] (Due Dec 23) | [ ] (Due Dec 30) | [ ] (Due Jan 19) |
