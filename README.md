@@ -13,16 +13,19 @@ Every solution in this repository follows:
 
 ## Progress Tracker
 
-| Phase | Topic | Status | Exam Score |
+**Overall Course Mastery:** `2 / 120 Sessions (1.7%)`  
+`[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` • **Current Focus:** Phase 0, Session 3
+
+| Phase | Topic | Progress Bar | Sessions |
 | :--- | :--- | :--- | :--- |
-| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | In Progress (Session 2/10 Done — Next: Session 3) | — |
-| **Phase 1** | Linear Patterns & Binary Search | Locked | — |
-| **Phase 2** | Recursion, Backtracking & Bit Manipulation | Locked | — |
-| **Phase 3** | Linked Lists, Stacks, Queues, Heaps & Greedy | Locked | — |
-| **Phase 4** | Trees, BSTs & Tries | Locked | — |
-| **Phase 5** | Graphs & Network Algorithms | Locked | — |
-| **Phase 6** | Dynamic Programming | Locked | — |
-| **Phase 7** | Blind Mixed Drills & Interview Simulations | Locked | — |
+| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | `██░░░░░░░░` **20%** | `2 / 10` *(Next: S3)* |
+| **Phase 1** | Linear Patterns & Binary Search | `░░░░░░░░░░` 0% | `0 / 18` *(Locked)* |
+| **Phase 2** | Recursion, Backtracking & Bit Manipulation | `░░░░░░░░░░` 0% | `0 / 12` *(Locked)* |
+| **Phase 3** | Linked Lists, Stacks, Queues, Heaps & Greedy | `░░░░░░░░░░` 0% | `0 / 16` *(Locked)* |
+| **Phase 4** | Trees, BSTs & Tries | `░░░░░░░░░░` 0% | `0 / 14` *(Locked)* |
+| **Phase 5** | Graphs & Network Algorithms | `░░░░░░░░░░` 0% | `0 / 18` *(Locked)* |
+| **Phase 6** | Dynamic Programming | `░░░░░░░░░░` 0% | `0 / 18` *(Locked)* |
+| **Phase 7** | Blind Mixed Drills & Interview Simulations | `░░░░░░░░░░` 0% | `0 / 14` *(Locked)* |
 
 ## Core Logs
 - [Pattern Trigger Cards](./pattern_cards.md) — Self-written *"When I see X, think Y"* rules.
