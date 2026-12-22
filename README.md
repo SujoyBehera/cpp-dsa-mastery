@@ -13,12 +13,12 @@ Every solution in this repository follows:
 
 ## Progress Tracker
 
-**Overall Course Mastery:** `2 / 120 Sessions (1.7%)`  
-`[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` • **Current Focus:** Phase 0, Session 3
+**Overall Course Mastery:** `3 / 120 Sessions (2.5%)`  
+`[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` • **Current Focus:** Phase 0, Session 4 (C++ STL Power Pack!)
 
 | Phase | Topic | Progress Bar | Sessions |
 | :--- | :--- | :--- | :--- |
-| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | `██░░░░░░░░` **20%** | `2 / 10` *(Next: S3)* |
+| **Phase 0** | C++ STL Toolkit, Big-O & Constraint Decoding | `███░░░░░░░` **30%** | `3 / 10` *(Next: S4)* |
 | **Phase 1** | Linear Patterns & Binary Search | `░░░░░░░░░░` 0% | `0 / 18` *(Locked)* |
 | **Phase 2** | Recursion, Backtracking & Bit Manipulation | `░░░░░░░░░░` 0% | `0 / 12` *(Locked)* |
 | **Phase 3** | Linked Lists, Stacks, Queues, Heaps & Greedy | `░░░░░░░░░░` 0% | `0 / 16` *(Locked)* |
